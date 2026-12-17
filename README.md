@@ -2,16 +2,13 @@
 
 Junior at Harvard College studying Applied Math and Russian.
 
-I like problems where messy real-world data has to become a decision someone can act on.
-
-Outside of code: my faith in Jesus Christ, figure skating, Armenia, ultramarathons and piano.
+Outside of code: my faith in Jesus, ultramarathons, and figure skating.
 
 ---
 
 #### China media monitoring
 
-- [**China Media Monitor**](https://github.com/raymondjiang0/raymonds-tool): React + FastAPI app, built at the [Special Competitive Studies Project](https://www.scsp.ai), that turns Chinese state-media monitoring into intelligence briefs, teleprompter scripts and narrative-divergence analysis
-- [**Red-News-Tracker**](https://github.com/raymondjiang0/Red-News-Tracker): parses CGTN and CCTV live streams and flags national-security-relevant coverage
+- [**China Media Monitor**](https://github.com/raymondjiang0/raymonds-tool): React + FastAPI app, built at the [Special Competitive Studies Project](https://www.scsp.ai), that turns Chinese state-media monitoring into intelligence briefs, teleprompter scripts and narrative-divergence analysis. I had a segment called "China News Tracker" at SCSP, see a sample here: https://www.youtube.com/watch?v=AC3yyUUHSB4&list=PL9k1tZRbdMbXMNOf5O2jEPbpiTcYv2CGd&index=44
 
 #### Robotics
 
@@ -20,7 +17,7 @@ Outside of code: my faith in Jesus Christ, figure skating, Armenia, ultramaratho
 
 #### Forecasting and analytics
 
-- [**Estrato**](https://github.com/raymondjiang0/estrato): graphite price forecast wired into a mine capital-allocation model
+- [**South Star Price Forecasting**](https://github.com/raymondjiang0/estrato): graphite price forecast wired into a mine capital-allocation model
 - [**ECAC Analytics**](https://github.com/raymondjiang0/ecac-stats): advanced stats and printable game reports for Harvard women's hockey
 
 ---
